@@ -4,9 +4,10 @@
 
 - the few things worth knowing this week
 - two or three lines on each newsletter, with a link back to the original
+- what the columnists and essayists are arguing, credited to them, with their best point
 - which ones are worth opening in full
 
-Want it in your inbox instead? Ask Claude to email it to you, and it arrives as a designed newsletter with your own name and colors, like "Jim's Sunday Briefing." Say yes when it offers to send one every week.
+Want it in your inbox instead? Ask for it by email, and it arrives as a designed newsletter with your own name and colors, like "Jim's Sunday Briefing." Get a short **Morning letter** every day, a full **Digest** every week, or both.
 
 It only reads your email. It never deletes, archives, unsubscribes or replies to anything, and the only email it sends is your digest, to you.
 
@@ -50,7 +51,7 @@ Works in Claude and ChatGPT:
 1. Type: **Email me my newsletter digest.**
 2. It asks what to call your digest and what color you'd like. Pick anything, like "The Sunday Briefing" in navy, or just say "you pick."
 3. Check your inbox. Your digest arrives as a designed newsletter that's all yours.
-4. When it asks **"Want this every Sunday morning?"**, say yes, and pick a different day or time if you'd like.
+4. When it offers a schedule, pick a **Morning letter** every day (the last 24 hours, written like a short letter), a full **Digest** every Sunday, or both. Change the day or time to whatever you like.
 5. Say **"remember my digest name and color"** so every week looks the same.
 
 Everything runs in your own Claude or ChatGPT account. Nothing goes through anyone else's server.
