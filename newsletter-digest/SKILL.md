@@ -1,6 +1,6 @@
 ---
 name: newsletter-digest
-description: Reads the newsletters sitting in the user's email inbox and turns them into one short digest, with what each one said, the few things worth knowing across all of them, which ones are worth opening in full, and links back to the originals. Use this whenever someone asks to catch up on their newsletters, summarize or round up their newsletters, wants a weekly digest of their subscriptions, says their inbox is full of unread newsletters, or asks "what did my newsletters say this week," even if they don't use the word "digest."
+description: Reads the newsletters sitting in the user's email inbox and turns them into one short digest, with what each one said, the few things worth knowing across all of them, which ones are worth opening in full, and links back to the originals. It can also email the digest to the user as a designed newsletter in their own name and colors, once or every week. Use this whenever someone asks to catch up on their newsletters, summarize or round up their newsletters, wants a weekly digest of their subscriptions, wants their newsletters emailed to them as one digest, says their inbox is full of unread newsletters, or asks "what did my newsletters say this week," even if they don't use the word "digest."
 ---
 
 # Newsletter Digest
@@ -52,6 +52,39 @@ One to three picks, each with a sentence on why: a long piece that a summary can
 **Skipped**
 Names of anything you found but left out, so they can check your call.
 
+## Step 5: Show it, or send it
+
+By default, give the digest right here in the chat.
+
+If the person asks to have it emailed ("send it to me," "email me my digest"), or this is a scheduled weekly run, send it as a designed email instead. That's the version people tend to love, because it arrives looking like a newsletter that's theirs.
+
+### Their look
+
+The email carries the person's own name and colors. The first time they ask for the email, ask once, in one short message:
+
+- What to call it. Suggest "[their first name]'s Weekly Digest," or let them name it ("The Sunday Briefing").
+- A color. Offer a few: brick red (the default), navy, forest green, plum, or any color they name.
+
+Use these hex values: brick red `#C0392B`, navy `#1F3A5F`, forest green `#2E5E4E`, plum `#5B3A6B`. For any other color, pick a deep shade that reads well as text on white.
+
+If they skip the question, use the defaults: "[first name]'s Weekly Digest" in brick red. If you already know their choices (from earlier in the conversation or from what Claude remembers about them), use those without asking again. After they choose, suggest they ask you to remember it, so next week's digest looks the same.
+
+### Building the email
+
+Put the digest into the JSON format described at the top of `assets/build_email.py`, set `look.digest_name` and `look.accent`, and run:
+
+`python assets/build_email.py digest.json > digest.html`
+
+It produces email-safe HTML (tables and inline styles, which is what email apps can display). If you can't run code, write the HTML yourself in the same structure: a colored band at the top, the digest name large, a shaded "Worth knowing" box with numbered items, then each newsletter with a link, then "Worth opening in full," "Skipped" and a short footer.
+
+### Sending it
+
+Send it with the email connector to the person's own address only, never to anyone else unless they name the person themselves. Put the HTML in the HTML body and one plain sentence in the plain-text body. Subject: "[digest name] · [date range]". Then tell them it's on its way.
+
+### Every week
+
+After the first emailed digest, offer once: "Want this every Sunday morning?" If they say yes and you can create scheduled tasks, set one up for the day and time they want, with a prompt like: "Run my newsletter digest for the past 7 days and email it to me in my usual look." If you can't schedule tasks here, tell them they can ask for it each week, or set up a recurring task in Claude's Scheduled section if their app has one.
+
 ## How to write it
 
 - Plain language. Write like a friend telling them what was in the mail, not like a press summary.
@@ -61,6 +94,6 @@ Names of anything you found but left out, so they can check your call.
 
 ## Leave the inbox as you found it
 
-This skill only reads. Don't mark anything read, archive, label, delete, unsubscribe or reply unless the person asks for that in so many words. Their email stays in their Claude conversation; nothing goes anywhere else.
+Reading is all this skill does to the inbox. Don't mark anything read, archive, label, delete, unsubscribe or reply unless the person asks for that in so many words. The only thing it ever sends is the digest itself, to the person's own address, when they ask for it. Nothing goes anywhere else.
 
-If they ask to unsubscribe from something, or to do this every week, help with that as a separate step after the digest.
+If they ask to unsubscribe from something, help with that as a separate step after the digest.

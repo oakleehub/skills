@@ -6,7 +6,9 @@
 - two or three lines on each newsletter, with a link back to the original
 - which ones are worth opening in full
 
-It only reads your email. It never deletes, archives, unsubscribes or replies to anything.
+Want it in your inbox instead? Ask Claude to email it to you, and it arrives as a designed newsletter with your own name and colors, like "Jim's Sunday Briefing." Say yes when it offers to send one every week.
+
+It only reads your email. It never deletes, archives, unsubscribes or replies to anything, and the only email it sends is your digest, to you.
 
 ## [⬇ Download Newsletter Digest](https://github.com/oakleehub/skills/raw/main/newsletter-digest.zip)
 
@@ -21,7 +23,7 @@ You'll need a Claude account and a computer for setup.
 1. In Claude's sidebar, choose **Plugins**.
 2. Choose **Add** at the top right and upload the **newsletter-digest** folder (or the zip, if it asks for one).
 3. Connect your email: still in **Plugins**, open the **Connectors** tab and add **Gmail** (or **Outlook**).
-4. Start a new chat and type: **Catch me up on my newsletters from this week.**
+4. Start a new chat and type: **Catch me up on my newsletters from this week.** Or: **Email me my newsletter digest.**
 
 If Claude doesn't seem to use it, go to **Settings** and make sure **Code execution and file creation** is turned on.
 
