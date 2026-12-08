@@ -22,6 +22,9 @@ You'll need a Claude account and a computer for setup.
 
 1. In Claude's sidebar, choose **Plugins**.
 2. Choose **Add** at the top right and upload the **newsletter-digest** folder (or the zip, if it asks for one).
+
+   <img src="images/claude-plugins-add.png" alt="Claude's Plugins page with the Add button at top right" width="560">
+
 3. Connect your email: still in **Plugins**, open the **Connectors** tab and add **Gmail** (or **Outlook**).
 4. Start a new chat and type: **Catch me up on my newsletters from this week.** Or: **Email me my newsletter digest.**
 
@@ -31,7 +34,13 @@ If Claude doesn't seem to use it, go to **Settings** and make sure **Code execut
 
 1. Go to **chatgpt.com/skills** (or open **Customize** from ChatGPT's sidebar and choose **Skills**).
 2. Choose **Add**, then **Upload from your computer**, and pick the **newsletter-digest** folder.
+
+   <img src="images/chatgpt-skills-upload.png" alt="ChatGPT's Skills page with Add open, showing Upload from your computer" width="420">
+
 3. Connect your email: in **Customize**, open **Plugins** and click **+** next to **Gmail** (or **Outlook Email**).
+
+   <img src="images/chatgpt-connect-gmail.png" alt="ChatGPT's Plugins page with the plus button next to Gmail" width="460">
+
 4. Start a new chat and type: **Catch me up on my newsletters from this week.** Or: **Email me my newsletter digest.**
 
 ## Get it emailed to you, every week
