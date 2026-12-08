@@ -10,23 +10,25 @@ It only reads your email. It never deletes, archives, unsubscribes or replies to
 
 ## [⬇ Download Newsletter Digest](https://github.com/oakleehub/skills/raw/main/newsletter-digest.zip)
 
-That's the only file you need. Don't unzip it.
+It downloads as a zip file. Double-click it to unzip, and you'll get a folder called **newsletter-digest**.
 
 ---
 
 ## Add it to Claude
 
-You'll need a Claude account (the free plan works) and a computer for setup.
+You'll need a Claude account and a computer for setup.
 
-1. Open Claude and go to **Settings**. Under **Capabilities**, make sure **Code execution and file creation** is on.
-2. Go to **Customize**, then **Skills**, and upload the file you downloaded.
-3. Connect your email: in Claude's **Connectors**, add **Gmail** (or **Outlook**).
+1. In Claude's sidebar, choose **Plugins**.
+2. Choose **Add** at the top right and upload the **newsletter-digest** folder (or the zip, if it asks for one).
+3. Connect your email: still in **Plugins**, open the **Connectors** tab and add **Gmail** (or **Outlook**).
 4. Start a new chat and type: **Catch me up on my newsletters from this week.**
+
+If Claude doesn't seem to use it, go to **Settings** and make sure **Code execution and file creation** is turned on.
 
 ## Add it to ChatGPT
 
 1. In ChatGPT's sidebar, choose **Plugins**, then the **Skills** tab.
-2. Choose **Add**, then **Upload from your computer**, and pick the file you downloaded.
+2. Choose **Add**, then **Upload from your computer**, and pick the zip file you downloaded.
 3. Connect your email by adding Gmail or Outlook in ChatGPT's apps.
 4. Start a new chat and type: **Catch me up on my newsletters from this week.**
 
