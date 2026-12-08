@@ -1,0 +1,61 @@
+# Newsletter Digest
+
+**Too many newsletters, not enough time?** This free add-on for Claude or ChatGPT reads the newsletters in your inbox and gives you one short digest:
+
+- the few things worth knowing this week
+- two or three lines on each newsletter, with a link back to the original
+- which ones are worth opening in full
+
+It only reads your email. It never deletes, archives, unsubscribes or replies to anything.
+
+## [⬇ Download Newsletter Digest](https://github.com/oakleehub/skills/raw/main/newsletter-digest.zip)
+
+That's the only file you need. Don't unzip it.
+
+---
+
+## Add it to Claude
+
+You'll need a Claude account (the free plan works) and a computer for setup.
+
+1. Open Claude and go to **Settings**. Under **Capabilities**, make sure **Code execution and file creation** is on.
+2. Go to **Customize**, then **Skills**, and upload the file you downloaded.
+3. Connect your email: in Claude's **Connectors**, add **Gmail** (or **Outlook**).
+4. Start a new chat and type: **Catch me up on my newsletters from this week.**
+
+## Add it to ChatGPT
+
+1. In ChatGPT's sidebar, choose **Plugins**, then the **Skills** tab.
+2. Choose **Add**, then **Upload from your computer**, and pick the file you downloaded.
+3. Connect your email by adding Gmail or Outlook in ChatGPT's apps.
+4. Start a new chat and type: **Catch me up on my newsletters from this week.**
+
+## Don't want to install anything?
+
+Copy everything in the box below, paste it into a chat with Claude or ChatGPT (your email still has to be connected), and send it. You'll get the same digest, just for that one chat.
+
+```
+Read the newsletters in my email inbox from the past 7 days and give me one short digest.
+
+Only include real newsletters I subscribed to. Skip receipts, bills, shipping notices, sales emails, password resets and anything personal.
+
+Give me:
+1. Worth knowing this week: the 3 to 5 most important things across all of them, and which newsletter each came from.
+2. Newsletter by newsletter: 2 or 3 short bullets on each, with a link to the original.
+3. Worth opening in full: 1 to 3 picks, and why.
+4. Skipped: anything you found but left out.
+
+Write it in plain language, in your own words, short enough to read on my phone. Don't mark anything as read, archive, delete or unsubscribe from anything.
+```
+
+---
+
+## Questions
+
+**Is my email private?** Your email stays between you and your own Claude or ChatGPT account. Nothing is sent to me or anyone else.
+
+**Can I change how the digest looks?** Yes. Just tell Claude or ChatGPT what you want, like "put the business newsletters first," or "only cover this month."
+
+---
+
+Made by **Russell Peck**. I write [Closer to Home](#), a weekly letter about decisions made close to home and what they mean, and I run [Oaklee Strategies](https://oakleestrategies.com).
