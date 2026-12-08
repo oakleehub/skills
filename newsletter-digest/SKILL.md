@@ -71,11 +71,69 @@ If they skip the question, use the defaults: "[first name]'s Weekly Digest" in b
 
 ### Building the email
 
-Put the digest into the JSON format described at the top of `assets/build_email.py`, set `look.digest_name` and `look.accent`, and run:
+Write the email as HTML using the template below. Email apps ignore most modern web styling, so keep to what the template uses: tables, inline styles and web-safe fonts. Replace the CAPITALIZED placeholders and repeat the marked blocks as many times as you need.
 
-`python assets/build_email.py digest.json > digest.html`
+Colors: ACCENT is the reader's color. TINT is a very light version of it for the "Worth knowing" box (mix the accent about 8% into white: brick red `#F7ECEA`, navy `#E9EDF2`, forest green `#EAF0ED`, plum `#EFEAF1`).
 
-It produces email-safe HTML (tables and inline styles, which is what email apps can display). If you can't run code, write the HTML yourself in the same structure: a colored band at the top, the digest name large, a shaded "Worth knowing" box with numbered items, then each newsletter with a link, then "Worth opening in full," "Skipped" and a short footer.
+What makes it read well:
+
+- **Lead with a bold headline for each "Worth knowing" item,** then a sentence or two. "Data center moratoriums are spreading." works better than starting with a newsletter's name.
+- **Connect the dots.** When several newsletters covered the same story, make it one "Worth knowing" item and name each source. That's the part a reader can't get from any one newsletter.
+- **Say how much came in:** "25 issues from 24 senders."
+
+```html
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head>
+<body style="margin:0;padding:0;background:#F4F2EE;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#F4F2EE;"><tr><td align="center" style="padding:24px 12px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;background:#FFFFFF;">
+
+<!-- Header band -->
+<tr><td style="background:ACCENT;padding:32px 32px 28px;">
+<p style="margin:0;font-family:Georgia,'Times New Roman',serif;font-size:34px;line-height:1.15;font-weight:700;color:#FFFFFF;">DIGEST NAME</p>
+<p style="margin:10px 0 0;font-family:Helvetica,Arial,sans-serif;font-size:16px;color:#FFFFFF;">DATE RANGE</p>
+</td></tr>
+
+<tr><td style="padding:24px 32px 0;font-family:Helvetica,Arial,sans-serif;font-size:16px;color:#4B5563;">COUNT LINE, e.g. 25 issues from 24 newsletter senders.</td></tr>
+
+<!-- Worth knowing -->
+<tr><td style="padding:20px 32px 8px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:TINT;"><tr><td style="padding:22px 24px 10px;">
+<p style="margin:0 0 14px;font-family:Georgia,'Times New Roman',serif;font-size:24px;font-weight:700;color:ACCENT;">Worth knowing this week</p>
+<!-- Repeat for each item, numbering 1, 2, 3 -->
+<p style="margin:0 0 14px;font-family:Helvetica,Arial,sans-serif;font-size:15px;line-height:1.55;color:#1F2937;"><strong>1.&nbsp; BOLD HEADLINE.</strong> One or two sentences, naming the newsletters it came from.</p>
+<!-- End repeat -->
+</td></tr></table>
+</td></tr>
+
+<!-- Newsletter by newsletter -->
+<tr><td style="padding:24px 32px 0;">
+<p style="margin:0 0 4px;font-family:Georgia,'Times New Roman',serif;font-size:24px;font-weight:700;color:ACCENT;">Newsletter by newsletter</p>
+<!-- Repeat for each newsletter -->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td style="padding:18px 0;border-bottom:1px solid #E5E7EB;">
+<p style="margin:0;font-family:Georgia,'Times New Roman',serif;font-size:19px;font-weight:700;color:#111827;">NEWSLETTER NAME</p>
+<p style="margin:2px 0 8px;font-family:Helvetica,Arial,sans-serif;font-size:13px;color:#6B7280;">WRITER OR PUBLICATION &middot; DAY</p>
+<ul style="margin:0 0 8px;padding-left:20px;font-family:Helvetica,Arial,sans-serif;font-size:15px;line-height:1.5;color:#1F2937;"><li style="margin:0 0 4px;">POINT</li><li style="margin:0 0 4px;">POINT</li></ul>
+<a href="LINK" style="font-family:Helvetica,Arial,sans-serif;font-size:14px;font-weight:700;color:ACCENT;text-decoration:none;">Open the original &rarr;</a>
+</td></tr></table>
+<!-- End repeat -->
+</td></tr>
+
+<!-- Worth opening in full -->
+<tr><td style="padding:24px 32px 8px;">
+<p style="margin:0 0 12px;font-family:Georgia,'Times New Roman',serif;font-size:24px;font-weight:700;color:ACCENT;">Worth opening in full</p>
+<!-- Repeat for each pick -->
+<p style="margin:0 0 12px;font-family:Helvetica,Arial,sans-serif;font-size:15px;line-height:1.5;color:#1F2937;"><a href="LINK" style="font-weight:700;color:ACCENT;text-decoration:none;">NEWSLETTER NAME</a> &mdash; why it's worth the full read.</p>
+<!-- End repeat -->
+</td></tr>
+
+<tr><td style="padding:8px 32px 24px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:1.5;color:#6B7280;"><strong style="color:#1F2937;">Skipped:</strong> WHAT YOU LEFT OUT.</td></tr>
+
+<tr><td style="padding:16px 32px;background:TINT;font-family:Helvetica,Arial,sans-serif;font-size:12px;line-height:1.5;color:#6B7280;">Made from your own inbox by your own assistant. Nothing was marked read, archived or deleted.</td></tr>
+
+</table></td></tr></table>
+</body></html>
+```
 
 ### Sending it
 

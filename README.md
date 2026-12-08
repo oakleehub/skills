@@ -27,26 +27,24 @@ You'll need a Claude account and a computer for setup.
 
 If Claude doesn't seem to use it, go to **Settings** and make sure **Code execution and file creation** is turned on.
 
-## Get it emailed to you, every week
-
-Once it's added to Claude:
-
-1. Type: **Email me my newsletter digest.**
-2. Claude asks what to call it and what color you'd like. Pick anything, like "The Sunday Briefing" in navy, or just say "you pick."
-3. Check your inbox. Your digest arrives as a designed newsletter that's all yours.
-4. When Claude asks **"Want this every Sunday morning?"**, say yes, and pick a different day or time if you'd like.
-5. Tell Claude **"remember my digest name and color"** so every week looks the same.
-
-Everything runs in your own Claude account. Nothing goes through anyone else's server.
-
 ## Add it to ChatGPT
 
-1. In ChatGPT's sidebar, choose **Plugins**, then the **Skills** tab.
-2. Choose **Add**, then **Upload from your computer**, and pick the zip file you downloaded.
-3. Connect your email by adding Gmail or Outlook in ChatGPT's apps.
-4. Start a new chat and type: **Catch me up on my newsletters from this week.**
+1. Go to **chatgpt.com/skills** (or open **Customize** from ChatGPT's sidebar and choose **Skills**).
+2. Choose **Add**, then **Upload from your computer**, and pick the **newsletter-digest** folder.
+3. Connect your email: in **Customize**, open **Plugins** and click **+** next to **Gmail** (or **Outlook Email**).
+4. Start a new chat and type: **Catch me up on my newsletters from this week.** Or: **Email me my newsletter digest.**
 
-The emailed version is built for Claude. In ChatGPT it works only if your email connection there is allowed to send mail.
+## Get it emailed to you, every week
+
+Works in Claude and ChatGPT:
+
+1. Type: **Email me my newsletter digest.**
+2. It asks what to call your digest and what color you'd like. Pick anything, like "The Sunday Briefing" in navy, or just say "you pick."
+3. Check your inbox. Your digest arrives as a designed newsletter that's all yours.
+4. When it asks **"Want this every Sunday morning?"**, say yes, and pick a different day or time if you'd like.
+5. Say **"remember my digest name and color"** so every week looks the same.
+
+Everything runs in your own Claude or ChatGPT account. Nothing goes through anyone else's server.
 
 ## Don't want to install anything?
 
