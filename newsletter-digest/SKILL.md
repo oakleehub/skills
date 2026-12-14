@@ -150,7 +150,7 @@ What makes it read well:
 <tr><td style="padding:26px 14px 6px;"><p style="margin:0 0 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;letter-spacing:0.4px;color:ACCENT;"><span style="display:inline-block;width:9px;height:9px;border-radius:9px;background:ACCENT;margin-right:8px;"></span>Worth opening in full</p>
 <!-- Repeat this block for each pick -->
 <p style="margin:0 0 12px;font-family:Georgia,'Times New Roman',serif;font-size:17px;line-height:1.55;color:#16181D;"><a href="LINK" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-weight:800;color:ACCENT;text-decoration:none;">NEWSLETTER NAME</a>&nbsp; Why it's worth the full read.</p></td></tr>
-<tr><td style="padding:6px 14px 18px;font-family:Georgia,'Times New Roman',serif;font-size:18px;font-style:italic;line-height:1.5;color:#667085;">That's the week. Enjoy your Sunday.</td></tr>
+<tr><td style="padding:6px 14px 18px;font-family:Georgia,'Times New Roman',serif;font-size:18px;font-style:italic;line-height:1.5;color:#667085;">That's the week.</td></tr>
 <tr><td style="padding:10px 14px 30px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">
 <tr><td style="border-top:1px solid #ECEEF2;padding-top:16px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;line-height:1.7;color:#667085;">Made from your own inbox by your own assistant. Nothing was marked read, archived or deleted.</td></tr></table></td></tr>
 </table></td></tr></table></body></html>
