@@ -1,6 +1,6 @@
 ---
 name: newsletter-digest
-description: Reads the newsletters sitting in the user's email inbox and turns them into one short digest, with what each one said, the few things worth knowing across all of them, which ones are worth opening in full, and links back to the originals. It can also email the digest to the user as a designed newsletter in their own name and colors, once or every week. Use this whenever someone asks to catch up on their newsletters, summarize or round up their newsletters, wants a weekly digest of their subscriptions, wants their newsletters emailed to them as one digest, says their inbox is full of unread newsletters, or asks "what did my newsletters say this week," even if they don't use the word "digest."
+description: Reads the newsletters sitting in the user's email inbox and turns them into one short digest, with what each one said, the few things worth knowing across all of them, which ones are worth opening in full, and links back to the originals. It can also email the digest to the user as a designed newsletter in their own name and colors, once or every week. Use this whenever someone asks to catch up on their newsletters, summarize or round up their newsletters, wants a weekly digest of their subscriptions, wants their newsletters emailed to them as one digest, says their inbox is full of unread newsletters, pastes in newsletters or links to be summarized, wants a watch list of names or topics flagged in their newsletters, or asks "what did my newsletters say this week," even if they don't use the word "digest."
 ---
 
 # Newsletter Digest
@@ -9,7 +9,9 @@ People subscribe to more newsletters than they can read. This skill reads the on
 
 ## What you need
 
-An email connector: Gmail, or Outlook through Microsoft 365. If neither is connected, tell the person plainly that you need access to their email for this, and that they can connect Gmail or Outlook from Claude's connectors. Then stop. Don't ask them to paste emails in one at a time; that isn't the experience this skill is meant to give.
+An email connector is the best way in: Gmail, or Outlook through Microsoft 365. With one connected, you find and read the newsletters yourself.
+
+**No email connected? It still works.** Some people won't connect their inbox, and that's fine. Tell them once, in a sentence, that connecting Gmail or Outlook lets you do this for them every week, then offer the other way: they can paste newsletters into the chat or share links to them, as many as they like, and you'll give them the same digest. Treat pasted text and links as a normal way to use this, not a lesser one. If they share a link and you can open pages, read it; if you can't, ask them to paste the text. In this mode you can't email the digest, find quiet newsletters or check what's unread, so skip those parts without apologizing for them.
 
 ## Step 1: Daily or weekly
 
@@ -34,9 +36,29 @@ Leave out receipts, shipping notices, bills, password resets, calendar invites, 
 
 If more than 25 newsletters turn up, cover the 25 most recent and list the rest by name at the end, and offer to do the rest.
 
+**A fast first taste.** If nothing suggests this person has used the digest before, and they asked for it here in the chat, don't make them wait through thirty newsletters. Read the three most recent first and tell them what those said in a few lines, so they see it working inside a minute. Then say you're doing the rest, and carry on with the full digest. Skip this for emailed or scheduled digests.
+
 ## Step 3: Read them
 
 Open each newsletter and read the whole thing, not just the preview. If one newsletter sent several issues in the window, treat them together.
+
+Read past the ads. Sponsor blocks, "today's issue is brought to you by," referral rewards, upgrade pitches and house promotions are not what the newsletter said. Leave them out of the digest entirely.
+
+As you read, keep three small lists for Step 4:
+
+- **Watch list mentions.** If the person has a watch list (see below), note every place something on it shows up, even in passing.
+- **Dates.** Any real upcoming date a reader might act on: a hearing, a vote, a filing or registration deadline, an event, a sale ending, a launch. Not dates of things that already happened.
+- **The surprise.** Anything that cuts against what the other newsletters said, or against what most people would assume.
+
+### Their watch list
+
+A watch list is a short set of things the person wants to hear about whenever they come up: people, places, companies, bills, topics. "My county, my boss, the data center bill, anything about Duke Energy."
+
+- If they give you one, or you already know it (from earlier in the conversation or from what you remember about them), use it every time without asking again.
+- Match sensibly. A watched person matches their name and obvious short forms; a watched place matches the town, the county and its officials. Don't stretch a match to something merely related.
+- When something on the list comes up, it goes first in the digest, under **On your watch list**, saying what was said and where, with a link. When nothing came up, say nothing about the list.
+- If they don't have one, offer it once, after their first digest, in one line: "Want a watch list? Tell me a few names, places or topics and I'll flag them whenever they show up." If they give one, suggest they ask you to remember it.
+- They can change it any time in plain words: "add the school board," "stop watching Tesla."
 
 ## Step 4: Write it
 
@@ -48,7 +70,7 @@ First, sort what you read into **news** (reporting, roundups, announcements) and
 
 ### The Morning letter (daily)
 
-A short letter, not a list. Open with "Good morning, [first name]." Then three or four short paragraphs, each on one story that came in over the last day, with the newsletter's name in the sentence and a link woven into the words ("The Assembly reported that..."). Close with one commentary piece worth their time, in the treatment above, if there was one. Keep it to a two-minute read. No "Skipped" list unless something important was left out.
+A short letter, not a list. If something on their watch list came up in the last day, lead with it, above everything else. If a newsletter named a date in the next two days, work it into the relevant paragraph. Open with "Good morning, [first name]." Then three or four short paragraphs, each on one story that came in over the last day, with the newsletter's name in the sentence and a link woven into the words ("The Assembly reported that..."). Close with one commentary piece worth their time, in the treatment above, if there was one. Keep it to a two-minute read. No "Skipped" list unless something important was left out.
 
 ### The Digest (weekly)
 
@@ -56,6 +78,9 @@ Use this shape:
 
 **Your newsletters, [date range]**
 [How many newsletters, from how many senders.]
+
+**On your watch list**
+Only if they have a watch list and something on it came up. Each mention: the watched name, what was said, which newsletter, a link.
 
 **Worth knowing this week**
 Three to five things that matter most across everything they read. One or two sentences each, naming which newsletter it came from. If several newsletters covered the same story, say so; that overlap is useful to the reader.
@@ -71,8 +96,23 @@ Each opinion piece or essay from the week, in the treatment above: writer, their
 **Worth opening in full**
 One to three picks, each with a sentence on why: a long piece that a summary can't do justice to, something that bears on their work, a chart or image the summary can't carry.
 
+**One thing I didn't expect**
+A single pick, and only when there is a real one: the item that cut against what the rest of the week's newsletters said, or against what most readers would assume. Say what it said and why it's a surprise, in two sentences. If nothing qualifies, leave this section out. Never manufacture a surprise.
+
+**Dates to know**
+Upcoming dates the newsletters named, soonest first: the day and date, what happens, and which newsletter mentioned it. Only dates that are stated in a newsletter; never work one out or guess. Leave the section out if there are none.
+
+**Quiet this week**
+One line naming any newsletter they usually get that sent nothing in this window. To find these, search the 30 days before the window for newsletter senders (search results are enough; don't open those emails) and compare. Leave it out if everything showed up or you can't tell.
+
 **Skipped**
 Names of anything you found but left out, so they can check your call.
+
+### Other ways they can ask for it
+
+- **By topic.** If they say "group it by topic," replace "Newsletter by newsletter" with a few topic headings and put each point under its topic, still naming the newsletter it came from.
+- **To listen to.** If they ask to hear it ("read me my digest," "I'm driving"), or you're in a voice conversation, give a spoken version: no links, no lists, no headings. Short sentences, the newsletter named in each one, numbers rounded so they're easy to hear. About two minutes for a Morning letter, four for a Digest. Offer to send the links afterward.
+- **The ones they never open.** If they ask ("which newsletters do I never read?"), and once in the first Digest of each month, check which newsletter senders have had every issue sit unread for the past 60 days (in Gmail, `is:unread older_than:7d newer_than:60d` narrowed to newsletters, compared against what they did open). List them in one line under **Never opened lately** and offer to help them unsubscribe as a separate step. Don't nag: if they say they want to keep them, drop it and don't bring those ones up again.
 
 ## Step 5: Show it, or send it
 
@@ -116,6 +156,12 @@ What makes it read well:
 <p style="margin:0;font-family:Georgia,'Times New Roman',serif;font-size:34px;line-height:1.1;font-weight:700;letter-spacing:-0.5px;color:#FFFFFF;">DIGEST NAME</p>
 <p style="margin:16px 0 0;"><span style="display:inline-block;background:#FFFFFF;border-radius:999px;padding:6px 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:700;color:ACCENT;">COUNT LINE, e.g. 25 issues from 24 newsletters</span></p>
 </td></tr>
+<!-- On your watch list: include ONLY if they have a watch list and something on it came up. Otherwise leave this whole block out. -->
+<tr><td style="padding:26px 14px 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td style="border:2px solid ACCENT;border-radius:18px;padding:18px 20px 8px;">
+<p style="margin:0 0 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;letter-spacing:0.4px;color:ACCENT;"><span style="display:inline-block;width:9px;height:9px;border-radius:9px;background:ACCENT;margin-right:8px;"></span>On your watch list</p>
+<!-- Repeat this block for each mention -->
+<p style="margin:0 0 12px;font-family:Georgia,'Times New Roman',serif;font-size:17px;line-height:1.55;color:#16181D;"><span style="display:inline-block;background:ACCENT;border-radius:999px;padding:3px 11px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:700;color:#FFFFFF;">WATCHED NAME</span>&nbsp; What was said about it, and in which newsletter. <a href="LINK" style="color:ACCENT;font-weight:700;">Read it</a></p>
+</td></tr></table></td></tr>
 <tr><td style="padding:30px 14px 6px;"><p style="margin:0 0 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;letter-spacing:0.4px;color:ACCENT;"><span style="display:inline-block;width:9px;height:9px;border-radius:9px;background:ACCENT;margin-right:8px;"></span>The short version</p>
 <!-- Repeat this block for each 'short version' item, numbering 1, 2, 3 -->
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 18px;">
@@ -150,6 +196,18 @@ What makes it read well:
 <tr><td style="padding:26px 14px 6px;"><p style="margin:0 0 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;letter-spacing:0.4px;color:ACCENT;"><span style="display:inline-block;width:9px;height:9px;border-radius:9px;background:ACCENT;margin-right:8px;"></span>Worth opening in full</p>
 <!-- Repeat this block for each pick -->
 <p style="margin:0 0 12px;font-family:Georgia,'Times New Roman',serif;font-size:17px;line-height:1.55;color:#16181D;"><a href="LINK" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-weight:800;color:ACCENT;text-decoration:none;">NEWSLETTER NAME</a>&nbsp; Why it's worth the full read.</p></td></tr>
+<!-- One thing I didn't expect: include ONLY if something this week truly cut against the rest. Otherwise leave this block out. -->
+<tr><td style="padding:26px 14px 6px;"><p style="margin:0 0 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;letter-spacing:0.4px;color:ACCENT;"><span style="display:inline-block;width:9px;height:9px;border-radius:9px;background:ACCENT;margin-right:8px;"></span>One thing I didn't expect</p>
+<p style="margin:0 0 12px;font-family:Georgia,'Times New Roman',serif;font-size:17px;line-height:1.55;color:#16181D;"><a href="LINK" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-weight:800;color:ACCENT;text-decoration:none;">NEWSLETTER NAME</a>&nbsp; What it said, and why it is a surprise next to everything else this week.</p></td></tr>
+<!-- Dates to know: include ONLY if the newsletters named real upcoming dates. Otherwise leave this block out. -->
+<tr><td style="padding:26px 14px 6px;"><p style="margin:0 0 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;letter-spacing:0.4px;color:ACCENT;"><span style="display:inline-block;width:9px;height:9px;border-radius:9px;background:ACCENT;margin-right:8px;"></span>Dates to know</p>
+<!-- Repeat this block for each date, soonest first -->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 10px;"><tr>
+<td width="92" valign="top" style="width:92px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:800;line-height:1.5;color:ACCENT;">DAY, DATE</td>
+<td valign="top" style="font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.5;color:#16181D;">What happens, and which newsletter mentioned it.</td></tr></table>
+</td></tr>
+<!-- Quiet this week: include ONLY if a newsletter they usually get sent nothing. Otherwise leave this row out. -->
+<tr><td style="padding:0 14px 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;line-height:1.6;color:#667085;"><strong style="color:#16181D;">Quiet this week:</strong> NEWSLETTERS THAT SENT NOTHING.</td></tr>
 <tr><td style="padding:6px 14px 18px;font-family:Georgia,'Times New Roman',serif;font-size:18px;font-style:italic;line-height:1.5;color:#667085;">That's the week.</td></tr>
 <tr><td style="padding:10px 14px 30px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">
 <tr><td style="border-top:1px solid #ECEEF2;padding-top:16px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;line-height:1.7;color:#667085;">Made from your own inbox by your own assistant. Nothing was marked read, archived or deleted.</td></tr></table></td></tr>
@@ -169,6 +227,12 @@ What makes it read well:
 <p style="margin:0;font-family:Georgia,'Times New Roman',serif;font-size:34px;line-height:1.1;font-weight:700;letter-spacing:-0.5px;color:#FFFFFF;">DIGEST NAME</p>
 <p style="margin:16px 0 0;"><span style="display:inline-block;background:#FFFFFF;border-radius:999px;padding:6px 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:700;color:ACCENT;">COUNT LINE, e.g. 6 newsletters · 2 minute read</span></p>
 </td></tr>
+<!-- On your watch list: include ONLY if they have a watch list and something on it came up. Otherwise leave this whole block out. -->
+<tr><td style="padding:26px 14px 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td style="border:2px solid ACCENT;border-radius:18px;padding:18px 20px 8px;">
+<p style="margin:0 0 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;letter-spacing:0.4px;color:ACCENT;"><span style="display:inline-block;width:9px;height:9px;border-radius:9px;background:ACCENT;margin-right:8px;"></span>On your watch list</p>
+<!-- Repeat this block for each mention -->
+<p style="margin:0 0 12px;font-family:Georgia,'Times New Roman',serif;font-size:17px;line-height:1.55;color:#16181D;"><span style="display:inline-block;background:ACCENT;border-radius:999px;padding:3px 11px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:700;color:#FFFFFF;">WATCHED NAME</span>&nbsp; What was said about it, and in which newsletter. <a href="LINK" style="color:ACCENT;font-weight:700;">Read it</a></p>
+</td></tr></table></td></tr>
 <tr><td style="padding:30px 14px 4px;"><p style="margin:0 0 20px;font-family:Georgia,'Times New Roman',serif;font-size:24px;line-height:1.3;font-weight:700;color:#16181D;">Good morning, FIRST NAME.</p>
 <!-- Repeat this block for each story, 3 or 4 in all -->
 <p style="margin:0 0 20px;font-family:Georgia,'Times New Roman',serif;font-size:18px;line-height:1.62;color:#16181D;">A STORY IN TWO OR THREE SENTENCES, with the newsletter named inside the sentence and <a href="LINK" style="color:ACCENT;font-weight:700;text-decoration:underline;">a few words woven in as the link</a>.</p></td></tr>
@@ -191,6 +255,8 @@ What makes it read well:
 ```
 
 ### Sending it
+
+If they ask to see it first ("show me before you send it," "preview it"), give the digest in the chat, say what the subject line will be, and send only after they say yes. Otherwise send without asking.
 
 Send it with the email connector to the person's own address only, never to anyone else unless they name the person themselves. Put the HTML in the HTML body and one plain sentence in the plain-text body. Subject: "[digest name]: [the top story as a plain headline of 5 to 9 words]", for both kinds. A headline gets opened; a date does not. Then tell them it's on its way.
 
