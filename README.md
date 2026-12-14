@@ -7,6 +7,15 @@
 - what the columnists and essayists are arguing, credited to them, with their best point
 - which ones are worth opening in full
 
+**New in version 2:**
+
+- **A watch list.** Tell it a few names, places or topics ("my county, my boss, the data center bill") and it flags them whenever they show up.
+- **Dates to know.** Deadlines, hearings and events pulled out of the week's newsletters.
+- **One thing I didn't expect.** The one item that cut against everything else.
+- **Quiet, and never opened.** Which newsletters sent nothing, and which ones you haven't opened in two months.
+- **No inbox needed.** Don't want to connect your email? Paste in newsletters or links and get the same digest.
+- **Listen to it.** Say "read me my digest" for a version made to be heard.
+
 Want it in your inbox instead? Ask for it by email, and it arrives as a designed newsletter with your own name and colors, like "Jim's Sunday Briefing." Get a short **Morning letter** every day, a full **Digest** every week, or both.
 
 It only reads your email. It never deletes, archives, unsubscribes or replies to anything, and the only email it sends is your digest, to you.
@@ -81,6 +90,12 @@ Write it in plain language, in your own words, short enough to read on my phone.
 **Is my email private?** Your email stays between you and your own Claude or ChatGPT account. Nothing is sent to me or anyone else.
 
 **Can I change how the digest looks?** Yes. Just tell Claude or ChatGPT what you want, like "put the business newsletters first," or "only cover this month."
+
+**How do I set up a watch list?** Type something like "Watch for anything about Wake County, Duke Energy and the school board," then say "remember my watch list."
+
+**Do I have to connect my email?** No. Paste newsletters or links into the chat and ask for a digest. Connecting your email is what lets it find them for you and send the digest every week.
+
+**Other things to try:** "Group it by topic." "Read me my digest." "Show me before you send it." "Which newsletters do I never open?"
 
 ---
 
