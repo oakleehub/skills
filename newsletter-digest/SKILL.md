@@ -48,7 +48,7 @@ First, sort what you read into **news** (reporting, roundups, announcements) and
 
 ### The Morning letter (daily)
 
-A short letter, not a list. Open with "Good morning, [first name]!" Then three or four short paragraphs, each on one story that came in over the last day, with the newsletter's name in the sentence and a link woven into the words ("The Assembly reported that..."). Close with one commentary piece worth their time, in the treatment above, if there was one. Keep it to a two-minute read. No "Skipped" list unless something important was left out.
+A short letter, not a list. Open with "Good morning, [first name]." Then three or four short paragraphs, each on one story that came in over the last day, with the newsletter's name in the sentence and a link woven into the words ("The Assembly reported that..."). Close with one commentary piece worth their time, in the treatment above, if there was one. Keep it to a two-minute read. No "Skipped" list unless something important was left out.
 
 ### The Digest (weekly)
 
@@ -85,124 +85,114 @@ If the person asks to have it emailed ("send it to me," "email me my digest"), o
 The email carries the person's own name and colors. The first time they ask for the email, ask once, in one short message:
 
 - What to call it. Suggest "[their first name]'s Weekly Digest," or let them name it ("The Sunday Briefing").
-- A color. Offer a few: brick red (the default), navy, forest green, plum, or any color they name.
+- A color. Offer a few: navy (the default), green, red, plum, black, or any color they name.
 
-Use these hex values: brick red `#C0392B`, navy `#1F3A5F`, forest green `#2E5E4E`, plum `#5B3A6B`. For any other color, pick a deep shade that reads well as text on white.
+Use these hex values: navy `#14335C`, green `#1E5B45`, red `#B3261E`, plum `#55306B`, black `#111111`. For any other color, pick a deep shade that reads well as text on white.
 
-If they skip the question, use the defaults: "[first name]'s Weekly Digest" in brick red. If you already know their choices (from earlier in the conversation or from what Claude remembers about them), use those without asking again. After they choose, suggest they ask you to remember it, so next week's digest looks the same.
+If they skip the question, use the defaults: "[first name]'s Weekly Digest" in navy. If you already know their choices (from earlier in the conversation or from what Claude remembers about them), use those without asking again. After they choose, suggest they ask you to remember it, so next week's digest looks the same.
 
 ### Building the email
 
 Write the email as HTML using the templates below: the Digest template for weekly, the Morning letter template for daily. Email apps ignore most modern web styling, so keep to what the template uses: tables, inline styles and web-safe fonts. Replace the CAPITALIZED placeholders and repeat the marked blocks as many times as you need.
 
-Colors: ACCENT is the reader's color. TINT is a very light version of it for the "Worth knowing" box (mix the accent about 8% into white: brick red `#F7ECEA`, navy `#E9EDF2`, forest green `#EAF0ED`, plum `#EFEAF1`).
+The look is a white page with soft round shapes and one color that belongs to the reader: a rounded card at the top, round badges, pill-shaped links and a short sign-off. The page background is always pure white. Never use cream, beige, tan or any off-white.
+
+Colors: ACCENT is the reader's color. TINT is a very pale wash of it, used for the round badges, the opinion cards and the pill links (mix the accent about 10% into white: navy `#E8EBEF`, green `#E9EFEC`, red `#F7E9E9`, plum `#EEEAF0`, black `#E7E7E7`).
 
 What makes it read well:
 
-- **Lead with a bold headline for each "Worth knowing" item,** then a sentence or two. "Data center moratoriums are spreading." works better than starting with a newsletter's name.
-- **Connect the dots.** When several newsletters covered the same story, make it one "Worth knowing" item and name each source. That's the part a reader can't get from any one newsletter.
+- **Lead with a short headline for each "short version" item,** then a sentence or two. "Data center moratoriums are spreading." works better than starting with a newsletter's name.
+- **Connect the dots.** When several newsletters covered the same story, make it one "short version" item and name each source. That's the part a reader can't get from any one newsletter.
 - **Say how much came in:** "25 issues from 24 senders."
 
 ```html
-<!DOCTYPE html>
-<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head>
-<body style="margin:0;padding:0;background:#F4F2EE;">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#F4F2EE;"><tr><td align="center" style="padding:24px 12px;">
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light only"></head>
+<body style="margin:0;padding:0;background:#FFFFFF;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#FFFFFF;">
+<tr><td align="center" style="padding:14px 12px 0;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;background:#FFFFFF;">
-
-<!-- Header band -->
-<tr><td style="background:ACCENT;padding:32px 32px 28px;">
-<p style="margin:0;font-family:Georgia,'Times New Roman',serif;font-size:34px;line-height:1.15;font-weight:700;color:#FFFFFF;">DIGEST NAME</p>
-<p style="margin:10px 0 0;font-family:Helvetica,Arial,sans-serif;font-size:16px;color:#FFFFFF;">DATE RANGE</p>
+<tr><td style="background:ACCENT;border-radius:22px;padding:26px 26px 24px;">
+<p style="margin:0 0 8px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;color:#FFFFFF;opacity:0.85;">DATE RANGE</p>
+<p style="margin:0;font-family:Georgia,'Times New Roman',serif;font-size:34px;line-height:1.1;font-weight:700;letter-spacing:-0.5px;color:#FFFFFF;">DIGEST NAME</p>
+<p style="margin:16px 0 0;"><span style="display:inline-block;background:#FFFFFF;border-radius:999px;padding:6px 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:700;color:ACCENT;">COUNT LINE, e.g. 25 issues from 24 newsletters</span></p>
 </td></tr>
-
-<tr><td style="padding:24px 32px 0;font-family:Helvetica,Arial,sans-serif;font-size:16px;color:#4B5563;">COUNT LINE, e.g. 25 issues from 24 newsletter senders.</td></tr>
-
-<!-- Worth knowing -->
-<tr><td style="padding:20px 32px 8px;">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:TINT;"><tr><td style="padding:22px 24px 10px;">
-<p style="margin:0 0 14px;font-family:Georgia,'Times New Roman',serif;font-size:24px;font-weight:700;color:ACCENT;">Worth knowing this week</p>
-<!-- Repeat for each item, numbering 1, 2, 3 -->
-<p style="margin:0 0 14px;font-family:Helvetica,Arial,sans-serif;font-size:15px;line-height:1.55;color:#1F2937;"><strong>1.&nbsp; BOLD HEADLINE.</strong> One or two sentences, naming the newsletters it came from.</p>
-<!-- End repeat -->
-</td></tr></table>
-</td></tr>
-
-<!-- Newsletter by newsletter -->
-<tr><td style="padding:24px 32px 0;">
-<p style="margin:0 0 4px;font-family:Georgia,'Times New Roman',serif;font-size:24px;font-weight:700;color:ACCENT;">Newsletter by newsletter</p>
-<!-- Repeat for each newsletter -->
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td style="padding:18px 0;border-bottom:1px solid #E5E7EB;">
-<p style="margin:0;font-family:Georgia,'Times New Roman',serif;font-size:19px;font-weight:700;color:#111827;">NEWSLETTER NAME</p>
-<p style="margin:2px 0 8px;font-family:Helvetica,Arial,sans-serif;font-size:13px;color:#6B7280;">WRITER OR PUBLICATION &middot; DAY</p>
-<ul style="margin:0 0 8px;padding-left:20px;font-family:Helvetica,Arial,sans-serif;font-size:15px;line-height:1.5;color:#1F2937;"><li style="margin:0 0 4px;">POINT</li><li style="margin:0 0 4px;">POINT</li></ul>
-<a href="LINK" style="font-family:Helvetica,Arial,sans-serif;font-size:14px;font-weight:700;color:ACCENT;text-decoration:none;">Open the original &rarr;</a>
-</td></tr></table>
-<!-- End repeat -->
-</td></tr>
-
-<!-- Commentary worth your time -->
-<tr><td style="padding:24px 32px 0;">
-<p style="margin:0 0 12px;font-family:Georgia,'Times New Roman',serif;font-size:24px;font-weight:700;color:ACCENT;">Commentary worth your time</p>
-<!-- Repeat for each opinion piece -->
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-left:3px solid ACCENT;margin:0 0 16px;"><tr><td style="padding:2px 0 2px 16px;">
-<p style="margin:0;font-family:Georgia,'Times New Roman',serif;font-size:18px;font-weight:700;color:#111827;">WRITER, in PUBLICATION</p>
-<p style="margin:6px 0 0;font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.5;font-style:italic;color:#1F2937;">Argues THEIR ARGUMENT IN ONE SENTENCE.</p>
-<p style="margin:6px 0 8px;font-family:Helvetica,Arial,sans-serif;font-size:15px;line-height:1.5;color:#1F2937;"><strong>Best point:</strong> THE STRONGEST POINT THEY MAKE.</p>
-<a href="LINK" style="font-family:Helvetica,Arial,sans-serif;font-size:14px;font-weight:700;color:ACCENT;text-decoration:none;">Read the full piece &rarr;</a>
-</td></tr></table>
-<!-- End repeat -->
-</td></tr>
-
-<!-- Worth opening in full -->
-<tr><td style="padding:24px 32px 8px;">
-<p style="margin:0 0 12px;font-family:Georgia,'Times New Roman',serif;font-size:24px;font-weight:700;color:ACCENT;">Worth opening in full</p>
-<!-- Repeat for each pick -->
-<p style="margin:0 0 12px;font-family:Helvetica,Arial,sans-serif;font-size:15px;line-height:1.5;color:#1F2937;"><a href="LINK" style="font-weight:700;color:ACCENT;text-decoration:none;">NEWSLETTER NAME</a> &mdash; why it's worth the full read.</p>
-<!-- End repeat -->
-</td></tr>
-
-<tr><td style="padding:8px 32px 24px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:1.5;color:#6B7280;"><strong style="color:#1F2937;">Skipped:</strong> WHAT YOU LEFT OUT.</td></tr>
-
-<tr><td style="padding:16px 32px;background:TINT;font-family:Helvetica,Arial,sans-serif;font-size:12px;line-height:1.5;color:#6B7280;">Made from your own inbox by your own assistant. Nothing was marked read, archived or deleted.</td></tr>
-
-</table></td></tr></table>
-</body></html>
+<tr><td style="padding:30px 14px 6px;"><p style="margin:0 0 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;letter-spacing:0.4px;color:ACCENT;"><span style="display:inline-block;width:9px;height:9px;border-radius:9px;background:ACCENT;margin-right:8px;"></span>The short version</p>
+<!-- Repeat this block for each 'short version' item, numbering 1, 2, 3 -->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 18px;">
+<tr>
+<td width="44" valign="top" style="width:44px;padding-top:2px;"><table role="presentation" cellpadding="0" cellspacing="0">
+<tr><td width="32" height="32" align="center" valign="middle" style="width:32px;height:32px;background:ACCENT;border-radius:32px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:800;line-height:32px;color:#FFFFFF;">1</td></tr></table></td>
+<td valign="top"><p style="margin:0 0 4px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:19px;line-height:1.3;font-weight:800;letter-spacing:-0.2px;color:#16181D;">SHORT HEADLINE SENTENCE.</p>
+<p style="margin:0;font-family:Georgia,'Times New Roman',serif;font-size:17px;line-height:1.55;color:#16181D;">One or two sentences, naming the newsletters it came from.</p></td></tr></table></td></tr>
+<tr><td style="padding:18px 14px 6px;"><p style="margin:0 0 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;letter-spacing:0.4px;color:ACCENT;"><span style="display:inline-block;width:9px;height:9px;border-radius:9px;background:ACCENT;margin-right:8px;"></span>Newsletter by newsletter</p>
+<!-- Repeat this block for each newsletter -->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 6px;">
+<tr>
+<td width="44" valign="top" style="width:44px;padding-top:16px;"><table role="presentation" cellpadding="0" cellspacing="0">
+<tr><td width="32" height="32" align="center" valign="middle" style="width:32px;height:32px;background:TINT;border-radius:32px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:800;line-height:32px;color:ACCENT;">FIRST LETTER</td></tr></table></td>
+<td valign="top" style="padding:14px 0 16px;border-bottom:1px solid #ECEEF2;">
+<p style="margin:0;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:800;line-height:1.3;color:#16181D;"><a href="LINK" style="color:#16181D;text-decoration:none;">NEWSLETTER NAME</a><span style="font-size:14px;font-weight:500;color:#667085;"> &nbsp;WRITER OR PUBLICATION</span></p>
+<p style="margin:6px 0 0;font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.5;color:#16181D;">POINT</p><p style="margin:6px 0 0;font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.5;color:#16181D;">POINT</p>
+<p style="margin:10px 0 0;"><a href="LINK" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:700;color:ACCENT;text-decoration:none;">Open it &rsaquo;</a></p>
+</td></tr></table></td></tr>
+<tr><td style="padding:26px 14px 6px;"><p style="margin:0 0 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;letter-spacing:0.4px;color:ACCENT;"><span style="display:inline-block;width:9px;height:9px;border-radius:9px;background:ACCENT;margin-right:8px;"></span>Opinion, in the writers' own terms</p>
+<!-- Repeat this block for each opinion piece -->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 14px;">
+<tr><td style="background:TINT;border-radius:18px;padding:18px 20px 20px;">
+<table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 12px;">
+<tr><td valign="middle" style="padding-right:10px;"><table role="presentation" cellpadding="0" cellspacing="0">
+<tr><td width="34" height="34" align="center" valign="middle" style="width:34px;height:34px;background:ACCENT;border-radius:34px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:800;line-height:34px;color:#FFFFFF;">FIRST LETTER OF WRITER'S NAME</td></tr></table></td>
+<td valign="middle" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:800;line-height:1.25;color:#16181D;">WRITER<span style="font-weight:500;color:#667085;"> in PUBLICATION</span></td></tr></table>
+<p style="margin:0 0 10px;font-family:Georgia,'Times New Roman',serif;font-size:18px;line-height:1.5;color:#16181D;">Argues that THEIR ARGUMENT IN ONE SENTENCE.</p>
+<p style="margin:0 0 14px;font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.55;color:#16181D;"><span style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;color:ACCENT;">Best point&nbsp;</span> THE STRONGEST POINT THEY MAKE.</p>
+<a href="LINK" style="display:inline-block;background:TINT;border-radius:999px;padding:8px 16px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:700;color:ACCENT;text-decoration:none;">Read the whole piece</a>
+</td></tr></table></td></tr>
+<tr><td style="padding:26px 14px 6px;"><p style="margin:0 0 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;letter-spacing:0.4px;color:ACCENT;"><span style="display:inline-block;width:9px;height:9px;border-radius:9px;background:ACCENT;margin-right:8px;"></span>Worth opening in full</p>
+<!-- Repeat this block for each pick -->
+<p style="margin:0 0 12px;font-family:Georgia,'Times New Roman',serif;font-size:17px;line-height:1.55;color:#16181D;"><a href="LINK" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-weight:800;color:ACCENT;text-decoration:none;">NEWSLETTER NAME</a>&nbsp; Why it's worth the full read.</p></td></tr>
+<tr><td style="padding:6px 14px 18px;font-family:Georgia,'Times New Roman',serif;font-size:18px;font-style:italic;line-height:1.5;color:#667085;">That's the week. Enjoy your Sunday.</td></tr>
+<tr><td style="padding:10px 14px 30px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+<tr><td style="border-top:1px solid #ECEEF2;padding-top:16px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;line-height:1.7;color:#667085;">Made from your own inbox by your own assistant. Nothing was marked read, archived or deleted.</td></tr></table></td></tr>
+</table></td></tr></table></body></html>
 ```
 
-**Morning letter template (daily).** Same colors, lighter build: a header band, a greeting, a few paragraphs and one commentary pick.
+**Morning letter template (daily).** Same look, lighter build: the rounded card with the day on it, a greeting, a few paragraphs, one opinion card if there was one, and the sign-off. Leave the opinion card out entirely if there was no commentary.
 
 ```html
-<!DOCTYPE html>
-<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head>
-<body style="margin:0;padding:0;background:#F4F2EE;">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#F4F2EE;"><tr><td align="center" style="padding:24px 12px;">
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light only"></head>
+<body style="margin:0;padding:0;background:#FFFFFF;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#FFFFFF;">
+<tr><td align="center" style="padding:14px 12px 0;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;background:#FFFFFF;">
-<tr><td style="background:ACCENT;padding:26px 32px 22px;">
-<p style="margin:0;font-family:Georgia,'Times New Roman',serif;font-size:28px;line-height:1.2;font-weight:700;color:#FFFFFF;">DIGEST NAME</p>
-<p style="margin:8px 0 0;font-family:Helvetica,Arial,sans-serif;font-size:15px;color:#FFFFFF;">Morning letter &middot; DAY, DATE</p>
+<tr><td style="background:ACCENT;border-radius:22px;padding:26px 26px 24px;">
+<p style="margin:0 0 8px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;color:#FFFFFF;opacity:0.85;">DAY, DATE</p>
+<p style="margin:0;font-family:Georgia,'Times New Roman',serif;font-size:34px;line-height:1.1;font-weight:700;letter-spacing:-0.5px;color:#FFFFFF;">DIGEST NAME</p>
+<p style="margin:16px 0 0;"><span style="display:inline-block;background:#FFFFFF;border-radius:999px;padding:6px 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:700;color:ACCENT;">COUNT LINE, e.g. 6 newsletters · 2 minute read</span></p>
 </td></tr>
-<tr><td style="padding:28px 32px 8px;font-family:Georgia,'Times New Roman',serif;font-size:18px;line-height:1.65;color:#1F2937;">
-<p style="margin:0 0 18px;">Good morning, FIRST NAME!</p>
-<!-- Repeat: one paragraph per story, 3 or 4 total -->
-<p style="margin:0 0 18px;">A STORY IN TWO OR THREE SENTENCES, naming the newsletter, with <a href="LINK" style="color:ACCENT;">a link woven into the words</a>.</p>
-<!-- End repeat -->
-</td></tr>
-<!-- One commentary pick, if there was one -->
-<tr><td style="padding:0 32px 24px;">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:TINT;"><tr><td style="padding:18px 20px;font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.55;color:#1F2937;">
-<p style="margin:0 0 6px;font-family:Helvetica,Arial,sans-serif;font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:ACCENT;">Worth your time</p>
-<p style="margin:0;"><strong>WRITER</strong> argues THEIR ARGUMENT. Best point: THE STRONGEST POINT. <a href="LINK" style="color:ACCENT;font-weight:700;">Read it &rarr;</a></p>
-</td></tr></table>
-</td></tr>
-<tr><td style="padding:14px 32px;background:TINT;font-family:Helvetica,Arial,sans-serif;font-size:12px;line-height:1.5;color:#6B7280;">Made from your own inbox by your own assistant. Nothing was marked read, archived or deleted.</td></tr>
-</table></td></tr></table>
-</body></html>
+<tr><td style="padding:30px 14px 4px;"><p style="margin:0 0 20px;font-family:Georgia,'Times New Roman',serif;font-size:24px;line-height:1.3;font-weight:700;color:#16181D;">Good morning, FIRST NAME.</p>
+<!-- Repeat this block for each story, 3 or 4 in all -->
+<p style="margin:0 0 20px;font-family:Georgia,'Times New Roman',serif;font-size:18px;line-height:1.62;color:#16181D;">A STORY IN TWO OR THREE SENTENCES, with the newsletter named inside the sentence and <a href="LINK" style="color:ACCENT;font-weight:700;text-decoration:underline;">a few words woven in as the link</a>.</p></td></tr>
+<tr><td style="padding:8px 14px 6px;"><p style="margin:0 0 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;letter-spacing:0.4px;color:ACCENT;"><span style="display:inline-block;width:9px;height:9px;border-radius:9px;background:ACCENT;margin-right:8px;"></span>One opinion worth your time</p>
+<!-- Repeat this block for each opinion piece -->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 14px;">
+<tr><td style="background:TINT;border-radius:18px;padding:18px 20px 20px;">
+<table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 12px;">
+<tr><td valign="middle" style="padding-right:10px;"><table role="presentation" cellpadding="0" cellspacing="0">
+<tr><td width="34" height="34" align="center" valign="middle" style="width:34px;height:34px;background:ACCENT;border-radius:34px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:800;line-height:34px;color:#FFFFFF;">FIRST LETTER OF WRITER'S NAME</td></tr></table></td>
+<td valign="middle" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:800;line-height:1.25;color:#16181D;">WRITER<span style="font-weight:500;color:#667085;"> in PUBLICATION</span></td></tr></table>
+<p style="margin:0 0 10px;font-family:Georgia,'Times New Roman',serif;font-size:18px;line-height:1.5;color:#16181D;">Argues that THEIR ARGUMENT IN ONE SENTENCE.</p>
+<p style="margin:0 0 14px;font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.55;color:#16181D;"><span style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;color:ACCENT;">Best point&nbsp;</span> THE STRONGEST POINT THEY MAKE.</p>
+<a href="LINK" style="display:inline-block;background:TINT;border-radius:999px;padding:8px 16px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:700;color:ACCENT;text-decoration:none;">Read the whole piece</a>
+</td></tr></table></td></tr>
+<tr><td style="padding:6px 14px 18px;font-family:Georgia,'Times New Roman',serif;font-size:18px;font-style:italic;line-height:1.5;color:#667085;">That's the mail. See you tomorrow.</td></tr>
+<tr><td style="padding:10px 14px 30px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+<tr><td style="border-top:1px solid #ECEEF2;padding-top:16px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;line-height:1.7;color:#667085;">Made from your own inbox by your own assistant. Nothing was marked read, archived or deleted.</td></tr></table></td></tr>
+</table></td></tr></table></body></html>
 ```
 
 ### Sending it
 
-Send it with the email connector to the person's own address only, never to anyone else unless they name the person themselves. Put the HTML in the HTML body and one plain sentence in the plain-text body. Subject: "[digest name] · [date range]" for a Digest, or "[digest name] · Morning letter, [day]" for a Morning letter. Then tell them it's on its way.
+Send it with the email connector to the person's own address only, never to anyone else unless they name the person themselves. Put the HTML in the HTML body and one plain sentence in the plain-text body. Subject: "[digest name]: [the top story as a plain headline of 5 to 9 words]", for both kinds. A headline gets opened; a date does not. Then tell them it's on its way.
 
 ### Daily, weekly or both
 
@@ -216,6 +206,8 @@ If you can't schedule tasks here, tell them they can ask each day or week, or se
 ## How to write it
 
 - Plain language. Write like a friend telling them what was in the mail, not like a press summary.
+- Lead with the thing that happened, then say where it came from. Never open two items the same way, and don't open with "X reports that" or "According to X."
+- Short sentences, concrete facts, names and numbers. No wrap-up lines, no rhetorical questions, no exclamation marks.
 - Put things in your own words. Short quotes are fine when a writer's exact phrase matters, but don't reproduce paragraphs. The digest helps people decide what to read; it shouldn't replace the writers' work.
 - Keep each writer's point accurate, including the opinions. If a newsletter argues something, say it argues it; don't present opinion as fact, and don't add your own take on it.
 - Keep it short enough to read on a phone. If the person asks for more detail on one newsletter, give it then.
