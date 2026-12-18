@@ -100,3 +100,5 @@ Write it in plain language, in your own words, short enough to read on my phone.
 ---
 
 Made by **Russell Peck**. I write Closer to Home, a weekly letter about decisions made close to home and what they mean, and I run [Oaklee Strategies](https://oakleestrategies.com).
+
+Newsletter Digest is open source under the [MIT license](LICENSE). Use it, share it and change it freely; just keep the credit line. It is not affiliated with Anthropic or OpenAI.
