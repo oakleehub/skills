@@ -135,9 +135,9 @@ If they skip the question, use the defaults: "[first name]'s Weekly Digest" in n
 
 Write the email as HTML using the templates below: the Digest template for weekly, the Morning letter template for daily. Email apps ignore most modern web styling, so keep to what the template uses: tables, inline styles and web-safe fonts. Replace the CAPITALIZED placeholders and repeat the marked blocks as many times as you need.
 
-The look is a white page with soft round shapes and one color that belongs to the reader: a rounded card at the top, round badges, pill-shaped links and a short sign-off. The page background is always pure white. Never use cream, beige, tan or any off-white.
+The look is friendly, not corporate: a white page, a big rounded card at the top in the reader's color, bold plain headings, easy-to-read sans type, round badges, a soft green card for each opinion piece, pill-shaped buttons and a short sign-off. The page background is always pure white. Never use cream, beige, tan or any off-white.
 
-Colors: ACCENT is the reader's color. TINT is a very pale wash of it, used for the round badges, the opinion cards and the pill links (mix the accent about 10% into white: navy `#E8EBEF`, green `#E9EFEC`, red `#F7E9E9`, plum `#EEEAF0`, black `#E7E7E7`).
+Colors: ACCENT is the reader's color. TINT is a very pale wash of it, used only for the round letter badges next to each newsletter (mix the accent about 14% into white: navy `#DEE2E8`, green `#E0E8E5`, red `#F4E1E0`, plum `#E7E2EA`, black `#DEDEDE`). The yellow pill (`#FFD23F`), the pale yellow watch list card (`#FFF3C4`), the soft green opinion card (`#E3F5EC`) and the near-black text and buttons (`#14161C`) stay the same for everyone; leave them as they are in the template.
 
 What makes it read well:
 
@@ -151,66 +151,66 @@ What makes it read well:
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#FFFFFF;">
 <tr><td align="center" style="padding:14px 12px 0;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;background:#FFFFFF;">
-<tr><td style="background:ACCENT;border-radius:22px;padding:26px 26px 24px;">
+<tr><td style="background:ACCENT;border-radius:28px;padding:28px 28px 26px;">
 <p style="margin:0 0 8px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;color:#FFFFFF;opacity:0.85;">DATE RANGE</p>
-<p style="margin:0;font-family:Georgia,'Times New Roman',serif;font-size:34px;line-height:1.1;font-weight:700;letter-spacing:-0.5px;color:#FFFFFF;">DIGEST NAME</p>
-<p style="margin:16px 0 0;"><span style="display:inline-block;background:#FFFFFF;border-radius:999px;padding:6px 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:700;color:ACCENT;">COUNT LINE, e.g. 25 issues from 24 newsletters</span></p>
+<p style="margin:0;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:38px;line-height:1.02;font-weight:800;letter-spacing:-1px;color:#FFFFFF;">DIGEST NAME</p>
+<p style="margin:18px 0 0;"><span style="display:inline-block;background:#FFD23F;border-radius:999px;padding:7px 15px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:700;color:#14161C;">COUNT LINE, e.g. 25 issues from 24 newsletters</span></p>
 </td></tr>
 <!-- On your watch list: include ONLY if they have a watch list and something on it came up. Otherwise leave this whole block out. -->
-<tr><td style="padding:26px 14px 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td style="border:2px solid ACCENT;border-radius:18px;padding:18px 20px 8px;">
-<p style="margin:0 0 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;letter-spacing:0.4px;color:ACCENT;"><span style="display:inline-block;width:9px;height:9px;border-radius:9px;background:ACCENT;margin-right:8px;"></span>On your watch list</p>
+<tr><td style="padding:26px 14px 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td style="background:#FFF3C4;border-radius:24px;padding:22px 22px 10px;">
+<p style="margin:0 0 16px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:23px;line-height:1.15;font-weight:800;letter-spacing:-0.4px;color:#14161C;">On your watch list</p>
 <!-- Repeat this block for each mention -->
-<p style="margin:0 0 12px;font-family:Georgia,'Times New Roman',serif;font-size:17px;line-height:1.55;color:#16181D;"><span style="display:inline-block;background:ACCENT;border-radius:999px;padding:3px 11px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:700;color:#FFFFFF;">WATCHED NAME</span>&nbsp; What was said about it, and in which newsletter. <a href="LINK" style="color:ACCENT;font-weight:700;">Read it</a></p>
+<p style="margin:0 0 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;line-height:1.6;color:#14161C;"><span style="display:inline-block;background:#14161C;border-radius:999px;padding:3px 12px;font-size:13px;font-weight:700;color:#FFFFFF;">WATCHED NAME</span>&nbsp; What was said about it, and in which newsletter. <a href="LINK" style="color:#14161C;font-weight:700;">Read it</a></p>
 </td></tr></table></td></tr>
-<tr><td style="padding:30px 14px 6px;"><p style="margin:0 0 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;letter-spacing:0.4px;color:ACCENT;"><span style="display:inline-block;width:9px;height:9px;border-radius:9px;background:ACCENT;margin-right:8px;"></span>The short version</p>
+<tr><td style="padding:32px 14px 6px;"><p style="margin:0 0 16px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:23px;line-height:1.15;font-weight:800;letter-spacing:-0.4px;color:#14161C;">The short version</p>
 <!-- Repeat this block for each 'short version' item, numbering 1, 2, 3 -->
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 18px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 20px;">
 <tr>
-<td width="44" valign="top" style="width:44px;padding-top:2px;"><table role="presentation" cellpadding="0" cellspacing="0">
-<tr><td width="32" height="32" align="center" valign="middle" style="width:32px;height:32px;background:ACCENT;border-radius:32px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:800;line-height:32px;color:#FFFFFF;">1</td></tr></table></td>
-<td valign="top"><p style="margin:0 0 4px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:19px;line-height:1.3;font-weight:800;letter-spacing:-0.2px;color:#16181D;">SHORT HEADLINE SENTENCE.</p>
-<p style="margin:0;font-family:Georgia,'Times New Roman',serif;font-size:17px;line-height:1.55;color:#16181D;">One or two sentences, naming the newsletters it came from.</p></td></tr></table></td></tr>
-<tr><td style="padding:18px 14px 6px;"><p style="margin:0 0 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;letter-spacing:0.4px;color:ACCENT;"><span style="display:inline-block;width:9px;height:9px;border-radius:9px;background:ACCENT;margin-right:8px;"></span>Newsletter by newsletter</p>
+<td width="46" valign="top" style="width:46px;padding-top:1px;"><table role="presentation" cellpadding="0" cellspacing="0">
+<tr><td width="34" height="34" align="center" valign="middle" style="width:34px;height:34px;background:ACCENT;border-radius:34px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:800;line-height:34px;color:#FFFFFF;">1</td></tr></table></td>
+<td valign="top"><p style="margin:0 0 5px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:19px;line-height:1.3;font-weight:800;letter-spacing:-0.2px;color:#14161C;">SHORT HEADLINE SENTENCE.</p>
+<p style="margin:0;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;line-height:1.6;color:#14161C;">One or two sentences, naming the newsletters it came from.</p></td></tr></table></td></tr>
+<tr><td style="padding:18px 14px 6px;"><p style="margin:0 0 16px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:23px;line-height:1.15;font-weight:800;letter-spacing:-0.4px;color:#14161C;">Newsletter by newsletter</p>
 <!-- Repeat this block for each newsletter -->
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 6px;">
 <tr>
-<td width="44" valign="top" style="width:44px;padding-top:16px;"><table role="presentation" cellpadding="0" cellspacing="0">
-<tr><td width="32" height="32" align="center" valign="middle" style="width:32px;height:32px;background:TINT;border-radius:32px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:800;line-height:32px;color:ACCENT;">FIRST LETTER</td></tr></table></td>
-<td valign="top" style="padding:14px 0 16px;border-bottom:1px solid #ECEEF2;">
-<p style="margin:0;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:800;line-height:1.3;color:#16181D;"><a href="LINK" style="color:#16181D;text-decoration:none;">NEWSLETTER NAME</a><span style="font-size:14px;font-weight:500;color:#667085;"> &nbsp;WRITER OR PUBLICATION</span></p>
-<p style="margin:6px 0 0;font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.5;color:#16181D;">POINT</p><p style="margin:6px 0 0;font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.5;color:#16181D;">POINT</p>
+<td width="46" valign="top" style="width:46px;padding-top:16px;"><table role="presentation" cellpadding="0" cellspacing="0">
+<tr><td width="34" height="34" align="center" valign="middle" style="width:34px;height:34px;background:TINT;border-radius:34px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:800;line-height:34px;color:ACCENT;">FIRST LETTER</td></tr></table></td>
+<td valign="top" style="padding:14px 0 16px;border-bottom:1px solid #E2E5EC;">
+<p style="margin:0;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:800;line-height:1.3;color:#14161C;"><a href="LINK" style="color:#14161C;text-decoration:none;">NEWSLETTER NAME</a><span style="font-size:14px;font-weight:500;color:#5B6275;"> &nbsp;WRITER OR PUBLICATION</span></p>
+<p style="margin:6px 0 0;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;line-height:1.55;color:#14161C;">POINT</p><p style="margin:6px 0 0;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;line-height:1.55;color:#14161C;">POINT</p>
 <p style="margin:10px 0 0;"><a href="LINK" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:700;color:ACCENT;text-decoration:none;">Open it &rsaquo;</a></p>
 </td></tr></table></td></tr>
-<tr><td style="padding:26px 14px 6px;"><p style="margin:0 0 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;letter-spacing:0.4px;color:ACCENT;"><span style="display:inline-block;width:9px;height:9px;border-radius:9px;background:ACCENT;margin-right:8px;"></span>Opinion, in the writers' own terms</p>
+<tr><td style="padding:28px 14px 6px;"><p style="margin:0 0 16px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:23px;line-height:1.15;font-weight:800;letter-spacing:-0.4px;color:#14161C;">Opinion, in the writers' own terms</p>
 <!-- Repeat this block for each opinion piece -->
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 14px;">
-<tr><td style="background:TINT;border-radius:18px;padding:18px 20px 20px;">
+<tr><td style="background:#E3F5EC;border-radius:24px;padding:22px 22px 24px;">
 <table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 12px;">
 <tr><td valign="middle" style="padding-right:10px;"><table role="presentation" cellpadding="0" cellspacing="0">
-<tr><td width="34" height="34" align="center" valign="middle" style="width:34px;height:34px;background:ACCENT;border-radius:34px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:800;line-height:34px;color:#FFFFFF;">FIRST LETTER OF WRITER'S NAME</td></tr></table></td>
-<td valign="middle" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:800;line-height:1.25;color:#16181D;">WRITER<span style="font-weight:500;color:#667085;"> in PUBLICATION</span></td></tr></table>
-<p style="margin:0 0 10px;font-family:Georgia,'Times New Roman',serif;font-size:18px;line-height:1.5;color:#16181D;">Argues that THEIR ARGUMENT IN ONE SENTENCE.</p>
-<p style="margin:0 0 14px;font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.55;color:#16181D;"><span style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;color:ACCENT;">Best point&nbsp;</span> THE STRONGEST POINT THEY MAKE.</p>
-<a href="LINK" style="display:inline-block;background:TINT;border-radius:999px;padding:8px 16px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:700;color:ACCENT;text-decoration:none;">Read the whole piece</a>
+<tr><td width="36" height="36" align="center" valign="middle" style="width:36px;height:36px;background:#14161C;border-radius:36px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:800;line-height:36px;color:#FFFFFF;">FIRST LETTER OF WRITER'S NAME</td></tr></table></td>
+<td valign="middle" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:800;line-height:1.25;color:#14161C;">WRITER<span style="font-weight:500;color:#5B6275;"> in PUBLICATION</span></td></tr></table>
+<p style="margin:0 0 10px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:18px;line-height:1.5;font-weight:600;color:#14161C;">Argues that THEIR ARGUMENT IN ONE SENTENCE.</p>
+<p style="margin:0 0 16px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;line-height:1.6;color:#14161C;"><span style="display:inline-block;background:#FFFFFF;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:800;color:#14161C;">Best point</span>&nbsp; THE STRONGEST POINT THEY MAKE.</p>
+<a href="LINK" style="display:inline-block;background:#14161C;border-radius:999px;padding:10px 18px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:700;color:#FFFFFF;text-decoration:none;">Read the whole piece</a>
 </td></tr></table></td></tr>
-<tr><td style="padding:26px 14px 6px;"><p style="margin:0 0 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;letter-spacing:0.4px;color:ACCENT;"><span style="display:inline-block;width:9px;height:9px;border-radius:9px;background:ACCENT;margin-right:8px;"></span>Worth opening in full</p>
+<tr><td style="padding:28px 14px 6px;"><p style="margin:0 0 16px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:23px;line-height:1.15;font-weight:800;letter-spacing:-0.4px;color:#14161C;">Worth opening in full</p>
 <!-- Repeat this block for each pick -->
-<p style="margin:0 0 12px;font-family:Georgia,'Times New Roman',serif;font-size:17px;line-height:1.55;color:#16181D;"><a href="LINK" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-weight:800;color:ACCENT;text-decoration:none;">NEWSLETTER NAME</a>&nbsp; Why it's worth the full read.</p></td></tr>
+<p style="margin:0 0 12px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;line-height:1.6;color:#14161C;"><a href="LINK" style="font-weight:800;color:ACCENT;text-decoration:none;">NEWSLETTER NAME</a>&nbsp; Why it's worth the full read.</p></td></tr>
 <!-- One thing I didn't expect: include ONLY if something this week truly cut against the rest. Otherwise leave this block out. -->
-<tr><td style="padding:26px 14px 6px;"><p style="margin:0 0 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;letter-spacing:0.4px;color:ACCENT;"><span style="display:inline-block;width:9px;height:9px;border-radius:9px;background:ACCENT;margin-right:8px;"></span>One thing I didn't expect</p>
-<p style="margin:0 0 12px;font-family:Georgia,'Times New Roman',serif;font-size:17px;line-height:1.55;color:#16181D;"><a href="LINK" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-weight:800;color:ACCENT;text-decoration:none;">NEWSLETTER NAME</a>&nbsp; What it said, and why it is a surprise next to everything else this week.</p></td></tr>
+<tr><td style="padding:28px 14px 6px;"><p style="margin:0 0 16px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:23px;line-height:1.15;font-weight:800;letter-spacing:-0.4px;color:#14161C;">One thing I didn't expect</p>
+<p style="margin:0 0 12px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;line-height:1.6;color:#14161C;"><a href="LINK" style="font-weight:800;color:ACCENT;text-decoration:none;">NEWSLETTER NAME</a>&nbsp; What it said, and why it is a surprise next to everything else this week.</p></td></tr>
 <!-- Dates to know: include ONLY if the newsletters named real upcoming dates. Otherwise leave this block out. -->
-<tr><td style="padding:26px 14px 6px;"><p style="margin:0 0 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;letter-spacing:0.4px;color:ACCENT;"><span style="display:inline-block;width:9px;height:9px;border-radius:9px;background:ACCENT;margin-right:8px;"></span>Dates to know</p>
+<tr><td style="padding:28px 14px 6px;"><p style="margin:0 0 16px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:23px;line-height:1.15;font-weight:800;letter-spacing:-0.4px;color:#14161C;">Dates to know</p>
 <!-- Repeat this block for each date, soonest first -->
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 10px;"><tr>
-<td width="92" valign="top" style="width:92px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:800;line-height:1.5;color:ACCENT;">DAY, DATE</td>
-<td valign="top" style="font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.5;color:#16181D;">What happens, and which newsletter mentioned it.</td></tr></table>
+<td width="96" valign="top" style="width:96px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:800;line-height:1.6;color:ACCENT;">DAY, DATE</td>
+<td valign="top" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;line-height:1.6;color:#14161C;">What happens, and which newsletter mentioned it.</td></tr></table>
 </td></tr>
 <!-- Quiet this week: include ONLY if a newsletter they usually get sent nothing. Otherwise leave this row out. -->
-<tr><td style="padding:0 14px 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;line-height:1.6;color:#667085;"><strong style="color:#16181D;">Quiet this week:</strong> NEWSLETTERS THAT SENT NOTHING.</td></tr>
-<tr><td style="padding:6px 14px 18px;font-family:Georgia,'Times New Roman',serif;font-size:18px;font-style:italic;line-height:1.5;color:#667085;">That's the week.</td></tr>
+<tr><td style="padding:0 14px 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;line-height:1.6;color:#5B6275;"><strong style="color:#14161C;">Quiet this week:</strong> NEWSLETTERS THAT SENT NOTHING.</td></tr>
+<tr><td style="padding:8px 14px 20px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:21px;font-weight:800;letter-spacing:-0.3px;line-height:1.3;color:ACCENT;">That's the week.</td></tr>
 <tr><td style="padding:10px 14px 30px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">
-<tr><td style="border-top:1px solid #ECEEF2;padding-top:16px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;line-height:1.7;color:#667085;">Made from your own inbox by your own assistant. Nothing was marked read, archived or deleted.</td></tr></table></td></tr>
+<tr><td style="border-top:1px solid #E2E5EC;padding-top:16px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;line-height:1.7;color:#5B6275;">Made from your own inbox by your own assistant. Nothing was marked read, archived or deleted.</td></tr></table></td></tr>
 </table></td></tr></table></body></html>
 ```
 
@@ -222,35 +222,35 @@ What makes it read well:
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#FFFFFF;">
 <tr><td align="center" style="padding:14px 12px 0;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;background:#FFFFFF;">
-<tr><td style="background:ACCENT;border-radius:22px;padding:26px 26px 24px;">
+<tr><td style="background:ACCENT;border-radius:28px;padding:28px 28px 26px;">
 <p style="margin:0 0 8px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;color:#FFFFFF;opacity:0.85;">DAY, DATE</p>
-<p style="margin:0;font-family:Georgia,'Times New Roman',serif;font-size:34px;line-height:1.1;font-weight:700;letter-spacing:-0.5px;color:#FFFFFF;">DIGEST NAME</p>
-<p style="margin:16px 0 0;"><span style="display:inline-block;background:#FFFFFF;border-radius:999px;padding:6px 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:700;color:ACCENT;">COUNT LINE, e.g. 6 newsletters · 2 minute read</span></p>
+<p style="margin:0;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:38px;line-height:1.02;font-weight:800;letter-spacing:-1px;color:#FFFFFF;">DIGEST NAME</p>
+<p style="margin:18px 0 0;"><span style="display:inline-block;background:#FFD23F;border-radius:999px;padding:7px 15px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:700;color:#14161C;">COUNT LINE, e.g. 6 newsletters · 2 minute read</span></p>
 </td></tr>
 <!-- On your watch list: include ONLY if they have a watch list and something on it came up. Otherwise leave this whole block out. -->
-<tr><td style="padding:26px 14px 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td style="border:2px solid ACCENT;border-radius:18px;padding:18px 20px 8px;">
-<p style="margin:0 0 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;letter-spacing:0.4px;color:ACCENT;"><span style="display:inline-block;width:9px;height:9px;border-radius:9px;background:ACCENT;margin-right:8px;"></span>On your watch list</p>
+<tr><td style="padding:26px 14px 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td style="background:#FFF3C4;border-radius:24px;padding:22px 22px 10px;">
+<p style="margin:0 0 16px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:23px;line-height:1.15;font-weight:800;letter-spacing:-0.4px;color:#14161C;">On your watch list</p>
 <!-- Repeat this block for each mention -->
-<p style="margin:0 0 12px;font-family:Georgia,'Times New Roman',serif;font-size:17px;line-height:1.55;color:#16181D;"><span style="display:inline-block;background:ACCENT;border-radius:999px;padding:3px 11px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:700;color:#FFFFFF;">WATCHED NAME</span>&nbsp; What was said about it, and in which newsletter. <a href="LINK" style="color:ACCENT;font-weight:700;">Read it</a></p>
+<p style="margin:0 0 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;line-height:1.6;color:#14161C;"><span style="display:inline-block;background:#14161C;border-radius:999px;padding:3px 12px;font-size:13px;font-weight:700;color:#FFFFFF;">WATCHED NAME</span>&nbsp; What was said about it, and in which newsletter. <a href="LINK" style="color:#14161C;font-weight:700;">Read it</a></p>
 </td></tr></table></td></tr>
-<tr><td style="padding:30px 14px 4px;"><p style="margin:0 0 20px;font-family:Georgia,'Times New Roman',serif;font-size:24px;line-height:1.3;font-weight:700;color:#16181D;">Good morning, FIRST NAME.</p>
+<tr><td style="padding:32px 14px 4px;"><p style="margin:0 0 20px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:30px;line-height:1.15;font-weight:800;letter-spacing:-0.6px;color:#14161C;">Good morning, FIRST NAME.</p>
 <!-- Repeat this block for each story, 3 or 4 in all -->
-<p style="margin:0 0 20px;font-family:Georgia,'Times New Roman',serif;font-size:18px;line-height:1.62;color:#16181D;">A STORY IN TWO OR THREE SENTENCES, with the newsletter named inside the sentence and <a href="LINK" style="color:ACCENT;font-weight:700;text-decoration:underline;">a few words woven in as the link</a>.</p></td></tr>
-<tr><td style="padding:8px 14px 6px;"><p style="margin:0 0 14px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;letter-spacing:0.4px;color:ACCENT;"><span style="display:inline-block;width:9px;height:9px;border-radius:9px;background:ACCENT;margin-right:8px;"></span>One opinion worth your time</p>
+<p style="margin:0 0 20px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;line-height:1.65;color:#14161C;">A STORY IN TWO OR THREE SENTENCES, with the newsletter named inside the sentence and <a href="LINK" style="color:ACCENT;font-weight:700;text-decoration:underline;">a few words woven in as the link</a>.</p></td></tr>
+<tr><td style="padding:10px 14px 6px;"><p style="margin:0 0 16px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:23px;line-height:1.15;font-weight:800;letter-spacing:-0.4px;color:#14161C;">One opinion worth your time</p>
 <!-- Repeat this block for each opinion piece -->
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 14px;">
-<tr><td style="background:TINT;border-radius:18px;padding:18px 20px 20px;">
+<tr><td style="background:#E3F5EC;border-radius:24px;padding:22px 22px 24px;">
 <table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 12px;">
 <tr><td valign="middle" style="padding-right:10px;"><table role="presentation" cellpadding="0" cellspacing="0">
-<tr><td width="34" height="34" align="center" valign="middle" style="width:34px;height:34px;background:ACCENT;border-radius:34px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:800;line-height:34px;color:#FFFFFF;">FIRST LETTER OF WRITER'S NAME</td></tr></table></td>
-<td valign="middle" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:800;line-height:1.25;color:#16181D;">WRITER<span style="font-weight:500;color:#667085;"> in PUBLICATION</span></td></tr></table>
-<p style="margin:0 0 10px;font-family:Georgia,'Times New Roman',serif;font-size:18px;line-height:1.5;color:#16181D;">Argues that THEIR ARGUMENT IN ONE SENTENCE.</p>
-<p style="margin:0 0 14px;font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.55;color:#16181D;"><span style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;color:ACCENT;">Best point&nbsp;</span> THE STRONGEST POINT THEY MAKE.</p>
-<a href="LINK" style="display:inline-block;background:TINT;border-radius:999px;padding:8px 16px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:700;color:ACCENT;text-decoration:none;">Read the whole piece</a>
+<tr><td width="36" height="36" align="center" valign="middle" style="width:36px;height:36px;background:#14161C;border-radius:36px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:800;line-height:36px;color:#FFFFFF;">FIRST LETTER OF WRITER'S NAME</td></tr></table></td>
+<td valign="middle" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:800;line-height:1.25;color:#14161C;">WRITER<span style="font-weight:500;color:#5B6275;"> in PUBLICATION</span></td></tr></table>
+<p style="margin:0 0 10px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:18px;line-height:1.5;font-weight:600;color:#14161C;">Argues that THEIR ARGUMENT IN ONE SENTENCE.</p>
+<p style="margin:0 0 16px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;line-height:1.6;color:#14161C;"><span style="display:inline-block;background:#FFFFFF;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:800;color:#14161C;">Best point</span>&nbsp; THE STRONGEST POINT THEY MAKE.</p>
+<a href="LINK" style="display:inline-block;background:#14161C;border-radius:999px;padding:10px 18px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:700;color:#FFFFFF;text-decoration:none;">Read the whole piece</a>
 </td></tr></table></td></tr>
-<tr><td style="padding:6px 14px 18px;font-family:Georgia,'Times New Roman',serif;font-size:18px;font-style:italic;line-height:1.5;color:#667085;">That's the mail. See you tomorrow.</td></tr>
+<tr><td style="padding:8px 14px 20px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:21px;font-weight:800;letter-spacing:-0.3px;line-height:1.3;color:ACCENT;">That's the mail. See you tomorrow.</td></tr>
 <tr><td style="padding:10px 14px 30px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">
-<tr><td style="border-top:1px solid #ECEEF2;padding-top:16px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;line-height:1.7;color:#667085;">Made from your own inbox by your own assistant. Nothing was marked read, archived or deleted.</td></tr></table></td></tr>
+<tr><td style="border-top:1px solid #E2E5EC;padding-top:16px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;line-height:1.7;color:#5B6275;">Made from your own inbox by your own assistant. Nothing was marked read, archived or deleted.</td></tr></table></td></tr>
 </table></td></tr></table></body></html>
 ```
 
