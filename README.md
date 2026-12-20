@@ -7,12 +7,18 @@
 - what the columnists and essayists are arguing, credited to them, with their best point
 - which ones are worth opening in full
 
-**New in version 2:**
+**Follow a story across issues**
+
+Ask “What changed since last week?” or “Where do the writers disagree?” When earlier issues are available, the digest compares dated accounts and links back to them. It can flag a detail that only one of the reviewed publications mentioned.
+
+Choose a one-minute, three-minute or seven-minute read. It works through busy weeks in batches of 25 and tells you when it could only read part of the mail.
+
+**More ways to use it**
 
 - **A watch list.** Tell it a few names, places or topics ("my county, my boss, the data center bill") and it flags them whenever they show up.
 - **Dates to know.** Deadlines, hearings and events pulled out of the week's newsletters.
 - **One thing I didn't expect.** The one item that cut against everything else.
-- **Quiet, and never opened.** Which newsletters sent nothing, and which ones you haven't opened in two months.
+- **Quiet and unread.** Which newsletters went quiet and, on request, which issues remain marked unread.
 - **No inbox needed.** Don't want to connect your email? Paste in newsletters or links and get the same digest.
 - **Listen to it.** Say "read me my digest" for a version made to be heard.
 
